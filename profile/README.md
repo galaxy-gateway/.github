@@ -1,5 +1,9 @@
 # Galaxy Gateway
 
+<p align="center">
+  <img src="../assets/logo.jpg" alt="Galaxy Gateway" width="280">
+</p>
+
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
