@@ -4,7 +4,7 @@ Thanks for helping. This guide applies to every repository in the org unless tha
 
 ## Where to start
 
-Find the project in the [hub catalog](https://github.com/galaxy-gateway/galaxy-gateway). Repos marked `active` welcome pull requests. Repos marked `experiment` or `cold` welcome issues first, so we can agree on direction before you write code.
+Browse the [public repositories](https://github.com/orgs/galaxy-gateway/repositories) and open the project you want to help with. Prefer issues labeled for contribution when a repo uses them.
 
 ## Issues first
 
@@ -12,7 +12,7 @@ For anything bigger than a small fix, open an issue before the pull request. Lar
 
 ## Setup
 
-Clone the single repo you want to change. To work on the whole org at once, install the `meta` CLI (`cargo install metarepo`), clone the hub, and run `meta git clone`. See the hub docs for details.
+Clone the single repo you want to change. For multi-repo workspaces, the [`meta` CLI](https://github.com/galaxy-gateway/glxy-repo) (`cargo install metarepo`) can manage several checkouts together; see that repo's docs for details.
 
 ## Commits
 

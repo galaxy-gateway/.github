@@ -59,7 +59,8 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement through GitHub
+reported to the community leaders responsible for enforcement at
+[hello@galaxy-gateway.dev](mailto:hello@galaxy-gateway.dev), or through GitHub
 private reporting: use the private form at
 https://github.com/galaxy-gateway/.github/security/advisories/new and mark the
 report as a Code of Conduct matter. All complaints will be reviewed and

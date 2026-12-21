@@ -4,7 +4,7 @@
 
 Please report vulnerabilities privately. Do not open a public issue, discussion, or pull request.
 
-Use GitHub private vulnerability reporting: go to the **Security** tab of the affected repository and choose **Report a vulnerability**. If the repository does not offer it, open the form at https://github.com/galaxy-gateway/.github/security/advisories/new or ask for a private channel in a minimal public issue that contains no details.
+Prefer GitHub private vulnerability reporting: go to the **Security** tab of the affected repository and choose **Report a vulnerability**. If the repository does not offer it, open the form at https://github.com/galaxy-gateway/.github/security/advisories/new or email [hello@galaxy-gateway.dev](mailto:hello@galaxy-gateway.dev) with a clear subject that this is a security report. If neither path works, ask for a private channel in a minimal public issue that contains no details.
 
 Include the affected repo and version, steps to reproduce, and the impact you see.
 
